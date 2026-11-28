@@ -4,7 +4,7 @@ const SUPABASE_ANON_KEY = "sb_publishable_QoMWTdDzPp6d_UZ28bV-BQ_UCvTQ6ES";
 const BUCKET = "vtc-videos";
 
 // Admin username is mapped to this email for Supabase password login.
-const ADMIN_USERNAME = "tpvtc2026";
+const ADMIN_USERNAME = "vtctp2026";
 const ADMIN_EMAIL = "tpvtc2026@example.com";
 
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
